@@ -1,0 +1,230 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<title>StudyVerse</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="cursor-glow"></div>
+    <div class="bg-animation">
+    <span></span>
+    <span></span>
+    <span></span>
+</div>
+<nav>
+
+<h2 class="logo">
+StudyVerse
+</h2>
+<ul>
+<li><a href="index.html">Home</a></li>
+<li><a href="#contact">Contact</a></li>
+<li><a href="#about">About</a></li>
+</ul>
+
+</nav>
+<section class="hero">
+    <p class="hero-label">MY STUDY SPACE</p>
+
+    <h1>Hey, I'm Anshika! </h1>
+    <img src="./myphoto.jpg" class="profile" alt="Anshika's profile photo">
+    <h2>B.Tech CSE Student</h2>
+
+    <p>
+        A little space for my notes, practice and college resources.
+    </p>
+
+    <p class="hero-resources">
+        Notes · PPTs · Tutorials · PYQs
+    </p>
+</section>
+
+<div class="top-actions">
+
+<input
+type="text"
+placeholder="Search Subjects..."
+class="search"
+onkeyup="searchSubjects()">
+
+    <button onclick="darkMode()" class="dark-btn">
+        Dark Mode 
+    </button>
+
+</div>
+
+</div>
+
+<h2 class="semester-title">
+     Semester 1
+</h2>
+<div class="container">
+
+<div class="card subject-card reveal">
+<h2>Engineering Calculus</h2>
+    <img src="https://cdn-icons-png.flaticon.com/512/2103/2103633.png">
+    <a href="calculas.html"class="open-btn">View Resources →</a>    
+</div>
+
+<div class="card subject-card reveal">
+    <h2>Computational Programming and Thinking Using Python</h2>
+    <img src="https://cdn-icons-png.flaticon.com/512/5968/5968350.png" alt="Python icon">
+
+    <a href="python.html" class="open-btn">View Resources →</a>
+</div>
+
+<div class="card subject-card reveal">
+
+<h2>Introduction to Electrical and Electronics</h2>
+<img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png" width="100">
+
+<a href="electronics.html" class="open-btn">View Resources →</a>    
+</div>
+
+<div class="card subject-card reveal">
+<h2>Electromagnetism and Mechanics</h2>
+<img src="https://cdn-icons-png.flaticon.com/512/2784/2784487.png" width="100">
+
+<a href="mechanics.html" class="open-btn">View Resources →</a>
+</div>
+
+<div class="card subject-card reveal">
+<h2>Environment Studies</h2>
+<img src="https://cdn-icons-png.flaticon.com/512/427/427735.png" width="100">
+
+<a href="environment.html" class="open-btn">View Resources →</a>    
+
+</div>
+
+</div>
+
+<h2 class="semester-title">
+    📚 Semester 2
+</h2>
+
+<div class="container">
+
+<div class="card subject-card reveal">
+<h2>Linear Algebra & ODE</h2>
+<img src="https://cdn-icons-png.flaticon.com/512/2103/2103633.png" width="100">
+
+<a href="linearalgebra.html"class="open-btn">View Resources →</a>   
+</div>
+
+<div class="card subject-card reveal">
+<h2>Discrete Structures & Mathematics</h2>
+<img src="https://cdn-icons-png.flaticon.com/512/3135/3135768.png" width="100">
+
+<a href="dms.html"class="open-btn">View Resources →</a>
+</div>
+
+<div class="card subject-card reveal">
+<h2>Digital Design</h2>
+<img src="https://cdn-icons-png.flaticon.com/512/1055/1055687.png" width="100">
+
+<a href="digitaldesign.html"class="open-btn">View Resources →</a>   
+</div>
+
+<div class="card subject-card reveal">
+    <h2>OOP Using Java</h2>
+
+    <img
+        src="https://cdn-icons-png.flaticon.com/512/226/226777.png"
+        alt="Java icon"
+        width="100"
+    >
+    <a href="java.html" class="open-btn">View Resources →</a>   
+</div>
+
+<section class="about-section" id="about">
+    <p class="section-label">A LITTLE ABOUT THIS PROJECT</p>
+    <h2>Learning feels easier when everything is in one place.</h2>
+
+    <p class="about-text">
+        StudyVerse is my student project, created to keep college
+        study resources organised and easy to find. It brings
+        together subject notes, tutorials, presentations and
+        previous year questions in one simple place.
+    </p>
+
+    <div class="about-features">
+        <div class="feature-card">
+            <span>📚</span>
+            <h3>Study Resources</h3>
+            <p>Notes, PPTs and useful learning materials.</p>
+        </div>
+
+        <div class="feature-card">
+            <span>🔎</span>
+            <h3>Easy to Find</h3>
+            <p>Search for subjects without scrolling endlessly.</p>
+        </div>
+
+        <div class="feature-card">
+            <span>💻</span>
+            <h3>Made by a Student</h3>
+            <p>A simple project built while learning web development.</p>
+        </div>
+    </div>
+</section>
+
+<section class="contact-section" id="contact">
+    <p class="section-label">LET'S CONNECT</p>
+    <h2>Have a question or suggestion?</h2>
+    <p class="contact-text">
+        Share your feedback or suggest a resource you'd like to see.
+    </p>
+
+    <form class="contact-form" id="contactForm">
+        <label for="contactName">Your name</label>
+        <input type="text" id="contactName"
+               placeholder="Enter your name" required>
+
+        <label for="contactEmail">Email address</label>
+        <input type="email" id="contactEmail"
+               placeholder="you@example.com" required>
+
+        <label for="contactMessage">Your message</label>
+        <textarea id="contactMessage" rows="4"
+                  placeholder="Write your suggestion..." required></textarea>
+
+        <button type="submit">Send Message ↗</button>
+        <p id="formMessage" class="form-message" aria-live="polite"></p>
+    </form>
+</section>
+
+
+<div class="stats">
+
+<div class="stat-box">
+        <h3>9+</h3>
+        <p>Subjects</p>
+    </div>
+
+    <div class="stat-box">
+        <h3>100+</h3>
+        <p>Resources</p>
+    </div>
+
+    <div class="stat-box">
+        <h3>20+</h3>
+        <p>Playlists</p>
+    </div>
+
+    <div class="stat-box">
+        <h3>150+</h3>
+        <p>Questions</p>
+    </div>
+
+</div>
+<footer>
+    <p>Made for students, by a student · © 2026 StudyVerse</p>
+</footer>
+
+
+</body>
+</html>
